@@ -25,7 +25,7 @@
   <PropertyGroup>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <TargetFrameworkProfile />
-    <ProjectGuid>{9B9301A0-40EA-4DA2-A2A4-CA46FC46A673}</ProjectGuid>
+    <ProjectGuid>{DBF0B6F2-B997-4F02-9C34-F8F270AD2144}</ProjectGuid>
     <NuGetPackageImportStamp>
     </NuGetPackageImportStamp>
   </PropertyGroup>
